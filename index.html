@@ -142,7 +142,7 @@ try{abiertos=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){abiertos=[]}
 const guardar=()=>{try{localStorage.setItem(KEY,JSON.stringify(abiertos))}catch(e){}};
 
 function diaActual(){
-  if(MODO_PRUEBA) return 24;
+  if(MODO_PRUEBA) return 25;
   const n=new Date();
   const ini=new Date(ANIO,11,1), fin=new Date(ANIO,11,25);
   if(n<ini) return 0;
