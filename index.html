@@ -146,7 +146,7 @@ function diaActual(){
   const n=new Date();
   const ini=new Date(ANIO,11,1), fin=new Date(ANIO,11,25);
   if(n<ini) return 0;
-  if(n>=fin) return 24;
+  if(n>=fin) return 25;
   return n.getDate();
 }
 
